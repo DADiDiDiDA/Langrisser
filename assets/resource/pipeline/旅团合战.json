@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795738933997,
+            "lastSyncTime": 1796167946670,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Langrisser\\assets\\resource\\pipeline\\旅团合战.json",
             "savedViewport": {
-                "x": -5037,
-                "y": 941,
-                "zoom": 0.57
+                "x": -5906,
+                "y": 1068,
+                "zoom": 0.71
             },
             "filename": "旅团合战",
             "version": "v2.1.1"
@@ -440,7 +440,8 @@
         "next": [
             "尝试寻找战斗界面-压制度-旅团合战",
             "所有据点压制是否完成",
-            "已位于主界面-旅团合战"
+            "已位于主界面-旅团合战",
+            "[JumpBack]团合战已开启-旅团合战_第二次"
         ],
         "$__mpe_code": {
             "position": {
@@ -602,6 +603,31 @@
             "position": {
                 "x": 12090,
                 "y": -2272
+            }
+        }
+    },
+    "所有据点压制是否完成": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    326,
+                    657,
+                    626,
+                    56
+                ],
+                "expected": [
+                    "可以重复进入挑战"
+                ]
+            }
+        },
+        "next": [
+            "尝试寻找战斗界面-压制完成-旅团合战"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 9004,
+                "y": -1185
             }
         }
     },
@@ -1012,28 +1038,31 @@
             }
         }
     },
-    "所有据点压制是否完成": {
+    "团合战已开启-旅团合战_第二次": {
+        "max_hit": 25,
         "recognition": {
             "type": "OCR",
             "param": {
-                "roi": [
-                    326,
-                    657,
-                    626,
-                    56
+                "roi": "尝试进入团合战界面-旅团合战",
+                "roi_offset": [
+                    412,
+                    -68,
+                    -103,
+                    18
                 ],
                 "expected": [
-                    "可以重复进入挑战"
+                    "已开启"
                 ]
             }
         },
-        "next": [
-            "尝试寻找战斗界面-压制完成-旅团合战"
-        ],
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 9004,
-                "y": -1185
+                "x": 8746,
+                "y": -985
             }
         }
     }

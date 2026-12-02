@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795573726494,
+            "lastSyncTime": 1796169842044,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Langrisser\\assets\\resource\\pipeline\\羁绊.json",
             "savedViewport": {
-                "x": -141,
-                "y": 169,
-                "zoom": 0.43
+                "x": -1040,
+                "y": -239,
+                "zoom": 0.62
             },
             "filename": "羁绊",
             "version": "v2.1.1"
@@ -47,8 +47,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 2933,
-                "y": -298
+                "x": 2952,
+                "y": -328
             }
         }
     },
@@ -106,8 +106,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 2893,
-                "y": -551
+                "x": 2957,
+                "y": -711
             }
         }
     },
@@ -142,10 +142,10 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    1134,
-                    190,
-                    121,
-                    71
+                    1157,
+                    209,
+                    100,
+                    43
                 ],
                 "expected": [
                     "^0$"
@@ -165,10 +165,10 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    1134,
-                    190,
-                    121,
-                    71
+                    1141,
+                    213,
+                    116,
+                    43
                 ],
                 "expected": [
                     "^0$"
@@ -219,6 +219,32 @@
             "position": {
                 "x": 1885,
                 "y": 694
+            }
+        }
+    },
+    "尝试返回上一级-羁绊": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    636,
+                    268,
+                    82,
+                    78
+                ],
+                "expected": [
+                    "碎片"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2624,
+                "y": 853
             }
         }
     },
@@ -330,8 +356,34 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 2967,
-                "y": 167
+                "x": 2963,
+                "y": 237
+            }
+        }
+    },
+    "疑似已扫荡无法扫荡": {
+        "max_hit": 10,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    915,
+                    620,
+                    178,
+                    84
+                ],
+                "template": [
+                    "无扫荡次数图标.png"
+                ]
+            }
+        },
+        "next": [
+            "尝试返回上一级-羁绊"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2309,
+                "y": 766
             }
         }
     },
@@ -558,60 +610,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 2931,
-                "y": 524
-            }
-        }
-    },
-    "疑似已扫荡无法扫荡": {
-        "max_hit": 10,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    915,
-                    620,
-                    178,
-                    84
-                ],
-                "template": [
-                    "无扫荡次数图标.png"
-                ]
-            }
-        },
-        "next": [
-            "尝试返回上一级-羁绊"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2309,
-                "y": 766
-            }
-        }
-    },
-    "尝试返回上一级-羁绊": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    636,
-                    268,
-                    82,
-                    78
-                ],
-                "expected": [
-                    "碎片"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 2624,
-                "y": 853
+                "x": 2940,
+                "y": 637
             }
         }
     }
