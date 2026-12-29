@@ -452,3 +452,5 @@ tools/ImageCropper/**/*.png
 
 config
 debug
+# MFAA 运行时界面布局文件（本机生成，不入库）
+**/mfa_layout.json
